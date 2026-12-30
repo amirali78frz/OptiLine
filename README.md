@@ -25,6 +25,10 @@ This document explains:
 
 To gain a better understanding of how to use the package, please review the provided test files.
 
+➡️ [Extra experiments](https://github.com/amirali78frz/OptiLine_experiments.git)
+
+For extra experiments with the package, please see the OptiLine_experiments repository.
+
 ## Licence
 
 OptiLine-Py is released under the GNU Lesser General Public License v3.0 (see [LICENSE](LICENSE)).
